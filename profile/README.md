@@ -8,7 +8,7 @@ Everything we build is designed with students in mind first. If you're stuck, co
 
 [yetanothersoftwaresuite.com](https://yetanothersoftwaresuite.com) · [Discord](https://discord.gg/yass) · [Instagram](https://instagram.com/yassrobotics)
 
-## Flagship Projects
+## Projects
 
 | Project | Description | Links |
 | --- | --- | --- |
