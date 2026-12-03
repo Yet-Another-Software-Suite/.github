@@ -4,13 +4,15 @@
 
 We build free, open-source software for FRC teams (and FTC starting in 2028). Our goal: make robot code easy to write, test and understand, so students spend less time stuck and more time driving.
 
+**YASS is the easiest way to use any library, even before you fully understand it.** Start with working code, watch it run in simulation and learn how it works as you go.
+
 Stuck? Come find us on [Discord](https://discord.gg/yass). We'll help, even if it has nothing to do with our libraries.
 
 [yetanothersoftwaresuite.com](https://yetanothersoftwaresuite.com) · [Discord](https://discord.gg/yass) · [Instagram](https://instagram.com/yassrobotics)
 
 ## New to FRC programming? Start here (2027)
 
-Go in this order. You don't have to finish one step before starting the next.
+Go in this order. You don't have to finish one step before starting the next, and you can use YASS from day one.
 
 ### 1. Learn Java: [Codecademy](https://www.codecademy.com/learn/learn-java)
 
@@ -33,9 +35,9 @@ Pick the one that matches the motors on your robot:
 - [REV docs](https://docs.revrobotics.com/): SPARK motor controllers and REVLib
 - [CTRE Phoenix 6 docs](https://v6.docs.ctr-electronics.com/): Talon FX, CANcoder and Pigeon 2
 
-### 5. Build with YASS
+### 5. Build with YASS (start any time)
 
-Now you're ready for the fun part. YASS takes the hardest parts of robot code off your plate.
+You don't need to understand everything first. YASS gives you working code right away, then helps you learn what it does as you go. It takes the hardest parts of robot code off your plate.
 
 ## Grow with YASS
 
@@ -67,6 +69,7 @@ Get vision working in your robot code without fighting your camera's library.
 
 ## Why teams pick YASS
 
+- **Use it before you understand it.** Start with code that works, then learn the details at your own pace.
 - **See it before you build it.** Simulation is built in, so you can practice with no robot at all.
 - **One library, many robots.** Hardware changes; your code and habits don't.
 - **Docs you can trust.** APIs stay stable and docs stay current, so tutorials (and AI assistants) stay correct.
