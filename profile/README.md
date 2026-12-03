@@ -9,9 +9,10 @@
   <a href="https://discord.gg/yass"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
-<h3 align="center">Master programming robots in days, not years.</h3>
+<h3 align="center">Built by the community, proven on real robots.</h3>
 
 <p align="center">
+  Master programming robots in days, not years.<br>
   Free, open-source software for FRC teams (and FTC starting in 2028).<br>
   <b>Start building on day one.</b><br>
   Begin with working code, watch it run in simulation and learn how it works along the way.
