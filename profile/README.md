@@ -115,8 +115,8 @@ Learn one set of tools and keep it from your first season to your last.
     <td align="center" width="50%">
       <a href="https://github.com/Yet-Another-Software-Suite/YALL"><img src="https://raw.githubusercontent.com/Yet-Another-Software-Suite/.github/main/assets/yall.png" alt="YALL logo" width="120"></a>
       <h3>YALL</h3>
-      <i>Yet Another Limelight Library</i>
-      <p>Get vision working in your robot code without fighting your camera's library.</p>
+      <i>Yet Another Localization Library</i>
+      <p>Use vision to find where your robot is on the field, without fighting your camera's library.</p>
       <a href="https://yall.yassrobotics.com"><b>Docs</b></a> · <a href="https://yet-another-software-suite.github.io/YALL/javadocs/"><b>Javadocs</b></a>
     </td>
   </tr>
