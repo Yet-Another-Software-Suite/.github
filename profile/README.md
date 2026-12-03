@@ -2,20 +2,77 @@
 
 **Master programming robots in days, not years.**
 
-We build free, open-source software for FRC teams (and FTC starting in 2028): swerve drive control, mechanism simulation, vision integration, and the tooling to hold it all together. The goal is to lower the floor for getting a robot programmed and working, so a team doesn't need a mentor with ten years of software experience to show up to competition with code that actually works.
+We build free, open-source software for FRC teams (and FTC starting in 2028). Our goal: make robot code easy to write, test and understand, so students spend less time stuck and more time driving.
 
-Everything we build is designed with students in mind first. If you're stuck, come find us on [Discord](https://discord.gg/yass) and we'll help you troubleshoot, even if it has nothing to do with our libraries. Less frustration, more time driving your robot.
+Stuck? Come find us on [Discord](https://discord.gg/yass). We'll help, even if it has nothing to do with our libraries.
 
 [yetanothersoftwaresuite.com](https://yetanothersoftwaresuite.com) · [Discord](https://discord.gg/yass) · [Instagram](https://instagram.com/yassrobotics)
 
-## Projects
+## New to FRC programming? Start here (2027)
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **[YAGSL](https://github.com/Yet-Another-Software-Suite/YAGSL)**<br>Yet Another Generic Swerve Library | Swerve drive code that works for a team running their first swerve chassis all the way up to a competition-tuned drivetrain. | [Docs](https://yagsl.yassrobotics.com) · [Config](https://config.yagsl.com) · [Tutorials](https://www.youtube.com/watch?v=4Tcyn_oj_G0&list=PLdhNPDifsCMLLe5pZoyHGXrMMVxNpJOxP) |
-| **[YAMS](https://github.com/Yet-Another-Software-Suite/YAMS)**<br>Yet Another Mechanism System | Write your mechanism code once and run it in both simulation and on the real robot, for FRC and FTC. | [Docs](https://yams.yassrobotics.com) · [Examples](https://github.com/Yet-Another-Software-Suite/YAMS/tree/master/examples) |
-| **[YALL](https://github.com/Yet-Another-Software-Suite/YALL)**<br>Yet Another Limelight Library | A simpler interface for getting Limelight vision working in your FRC robot code. | [Docs](https://yall.yassrobotics.com) · [Getting Started](https://github.com/Yet-Another-Software-Suite/YALL) · [Javadocs](https://yet-another-software-suite.github.io/YALL/javadocs/) |
-| **[YAMG](https://github.com/Yet-Another-Software-Suite/yamg)**<br>Yet Another Mechanism Generator | A web-based mechanism simulator and code generator, so you can prototype a mechanism before you've even built it. | [Live Tool](https://yamg.yassrobotics.com) |
+Go in this order. You don't have to finish one step before starting the next.
+
+### 1. Learn Java: [Codecademy](https://www.codecademy.com/learn/learn-java)
+
+The fastest way to learn Java. Fair warning: it can feel boring sometimes. Push through it, because every robot skill builds on Java.
+
+### 2. Learn WPILib: [docs.wpilib.org](https://docs.wpilib.org/en/latest/) (your main reference)
+
+The official docs for FRC robot code. Install the tools, make your first project and learn how robot code works. Start with [Zero to Robot](https://docs.wpilib.org/en/latest/docs/zero-to-robot/introduction.html).
+
+**When in doubt, check the WPILib docs first.**
+
+### 3. Second stop: [frcsoftware.org](https://frcsoftware.org/)
+
+Student-friendly lessons, including how to use vendor libraries. It's still unfinished, so use it alongside the WPILib docs, not instead of them.
+
+### 4. Read your vendor's docs
+
+Pick the one that matches the motors on your robot:
+
+- [REV docs](https://docs.revrobotics.com/): SPARK motor controllers and REVLib
+- [CTRE Phoenix 6 docs](https://v6.docs.ctr-electronics.com/): Talon FX, CANcoder and Pigeon 2
+
+### 5. Build with YASS
+
+Now you're ready for the fun part. YASS takes the hardest parts of robot code off your plate.
+
+## Grow with YASS
+
+Learn one set of tools and keep it from your first season to your last.
+
+### [YAMG](https://github.com/Yet-Another-Software-Suite/yamg): Yet Another Mechanism Generator
+
+Build a mechanism in your browser, watch it move in simulation and get working YAMS code. The easiest first step for rookies.
+
+[Live Tool](https://yamg.yassrobotics.com)
+
+### [YAMS](https://github.com/Yet-Another-Software-Suite/YAMS): Yet Another Mechanism System
+
+Write your mechanism code once and run it in simulation and on the real robot. Start with simple PID, then grow into motion profiles and feedforward. Your code stays the same when your motor controllers change.
+
+[Docs](https://yams.yassrobotics.com) · [Examples](https://github.com/Yet-Another-Software-Suite/YAMS/tree/master/examples)
+
+### [YAGSL](https://github.com/Yet-Another-Software-Suite/YAGSL): Yet Another Generic Swerve Library
+
+Swerve made simple, from your first swerve chassis to a competition-tuned drivetrain. Fill in the config tool and drive.
+
+[Docs](https://yagsl.yassrobotics.com) · [Config Tool](https://config.yagsl.com) · [Video Tutorials](https://www.youtube.com/watch?v=4Tcyn_oj_G0&list=PLdhNPDifsCMLLe5pZoyHGXrMMVxNpJOxP) (updated every season)
+
+### [YALL](https://github.com/Yet-Another-Software-Suite/YALL): Yet Another Limelight Library
+
+Get vision working in your robot code without fighting your camera's library.
+
+[Docs](https://yall.yassrobotics.com) · [Javadocs](https://yet-another-software-suite.github.io/YALL/javadocs/)
+
+## Why teams pick YASS
+
+- **See it before you build it.** Simulation is built in, so you can practice with no robot at all.
+- **One library, many robots.** Hardware changes; your code and habits don't.
+- **Docs you can trust.** APIs stay stable and docs stay current, so tutorials (and AI assistants) stay correct.
+- **Real people to help.** Ask anything on [Discord](https://discord.gg/yass).
+
+**Mentors:** teach control step by step and let students see every change in simulation. Because the API stays stable, your lessons keep working year after year.
 
 ## Contributing
 
