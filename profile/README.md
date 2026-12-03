@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/Yet-Another-Software-Suite/.github/main/assets/banner.png" alt="YASS: free, open-source FRC robot software" width="760">
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://yassrobotics.com"><img src="https://img.shields.io/badge/Website-yassrobotics.com-6abd2f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.youtube.com/@YASSRobotics"><img src="https://img.shields.io/badge/YouTube-@YASSRobotics-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/yassrobotics"><img src="https://img.shields.io/badge/Instagram-@yassrobotics-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
