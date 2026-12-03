@@ -32,7 +32,7 @@ Go in this order. You don't have to finish one step before starting the next, an
 
 **[Codecademy: Learn Java](https://www.codecademy.com/learn/learn-java)**
 
-The fastest way to learn Java. Fair warning: it can feel boring sometimes. Push through it, because every robot skill builds on Java.
+The fastest way to learn Java. ⚠️ **Heads up:** it can feel boring sometimes. Push through it, because every robot skill builds on Java.
 
 </details>
 
@@ -56,8 +56,7 @@ Start with **[Zero to Robot](https://docs.wpilib.org/en/latest/docs/zero-to-robo
 
 Student-friendly lessons, including how to use vendor libraries.
 
-> [!WARNING]
-> It's still unfinished, so use it alongside the WPILib docs, not instead of them.
+⚠️ **Heads up:** it's still unfinished, so use it alongside the WPILib docs, not instead of them.
 
 </details>
 
