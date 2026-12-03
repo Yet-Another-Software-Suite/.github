@@ -13,8 +13,8 @@
 
 <p align="center">
   Free, open-source software for FRC teams (and FTC starting in 2028).<br>
-  <b>YASS is the easiest way to use any library, even before you fully understand it.</b><br>
-  Start with working code, watch it run in simulation and learn how it works as you go.
+  <b>Start building on day one.</b><br>
+  Begin with working code, watch it run in simulation and learn how it works along the way.
 </p>
 
 ---
@@ -75,7 +75,7 @@ Pick the one that matches the motors on your robot:
 <summary><b>5. Build with YASS (start any time)</b></summary>
 <br>
 
-You don't need to understand everything first. YASS gives you working code right away, then helps you learn what it does as you go. It takes the hardest parts of robot code off your plate.
+YASS gives you working code right away and helps you learn what it does as you build. It takes the hardest parts of robot code off your plate.
 
 See the tools below.
 
@@ -124,7 +124,7 @@ Learn one set of tools and keep it from your first season to your last.
 
 ### Why teams pick YASS
 
-- **Use it before you understand it.** Start with code that works, then learn the details at your own pace.
+- **Learn by building.** Start with code that works, then explore the details at your own pace.
 - **See it before you build it.** Simulation is built in, so you can practice with no robot at all.
 - **One library, many robots.** Hardware changes; your code and habits don't.
 - **Docs you can trust.** APIs stay stable and docs stay current, so tutorials (and AI assistants) stay correct.
