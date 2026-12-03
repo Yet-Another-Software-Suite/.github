@@ -19,7 +19,7 @@
 
 ---
 
-## 🚀 New to FRC programming? Start here (2027)
+## New to FRC programming? Start here (2027)
 
 Go in this order. You don't have to finish one step before starting the next, and you can use YASS from day one. Tap a step to open it.
 
@@ -27,17 +27,17 @@ Go in this order. You don't have to finish one step before starting the next, an
 > **[docs.wpilib.org](https://docs.wpilib.org/en/latest/) is your main reference.** When in doubt, check the WPILib docs first.
 
 <details>
-<summary><b>1. ☕ Learn Java with Codecademy</b></summary>
+<summary><b>1. Learn Java with Codecademy</b></summary>
 <br>
 
 **[Codecademy: Learn Java](https://www.codecademy.com/learn/learn-java)**
 
-The fastest way to learn Java. ⚠️ **Heads up:** it can feel boring sometimes. Push through it, because every robot skill builds on Java.
+The fastest way to learn Java. **Note:** It can feel boring sometimes. Push through it, because every robot skill builds on Java.
 
 </details>
 
 <details>
-<summary><b>2. 📘 Learn WPILib (your main reference)</b></summary>
+<summary><b>2. Learn WPILib (your main reference)</b></summary>
 <br>
 
 **[docs.wpilib.org](https://docs.wpilib.org/en/latest/)**
@@ -49,19 +49,19 @@ Start with **[Zero to Robot](https://docs.wpilib.org/en/latest/docs/zero-to-robo
 </details>
 
 <details>
-<summary><b>3. 🧭 Second stop: frcsoftware.org</b></summary>
+<summary><b>3. Second stop: frcsoftware.org</b></summary>
 <br>
 
 **[frcsoftware.org](https://frcsoftware.org/)**
 
 Student-friendly lessons, including how to use vendor libraries.
 
-⚠️ **Heads up:** it's still unfinished, so use it alongside the WPILib docs, not instead of them.
+**Note:** It's still unfinished, so use it alongside the WPILib docs, not instead of them.
 
 </details>
 
 <details>
-<summary><b>4. ⚙️ Read your vendor's docs</b></summary>
+<summary><b>4. Read your vendor's docs</b></summary>
 <br>
 
 Pick the one that matches the motors on your robot:
@@ -72,7 +72,7 @@ Pick the one that matches the motors on your robot:
 </details>
 
 <details>
-<summary><b>5. 🐸 Build with YASS (start any time)</b></summary>
+<summary><b>5. Build with YASS (start any time)</b></summary>
 <br>
 
 You don't need to understand everything first. YASS gives you working code right away, then helps you learn what it does as you go. It takes the hardest parts of robot code off your plate.
@@ -83,7 +83,7 @@ See the tools below.
 
 ---
 
-## 🛠️ Grow with YASS
+## Grow with YASS
 
 Learn one set of tools and keep it from your first season to your last.
 
@@ -122,16 +122,16 @@ Learn one set of tools and keep it from your first season to your last.
   </tr>
 </table>
 
-### ✨ Why teams pick YASS
+### Why teams pick YASS
 
-- 🧠 **Use it before you understand it.** Start with code that works, then learn the details at your own pace.
-- 👀 **See it before you build it.** Simulation is built in, so you can practice with no robot at all.
-- 🔁 **One library, many robots.** Hardware changes; your code and habits don't.
-- 📚 **Docs you can trust.** APIs stay stable and docs stay current, so tutorials (and AI assistants) stay correct.
-- 💬 **Real people to help.** Ask anything on [Discord](https://discord.gg/yass).
+- **Use it before you understand it.** Start with code that works, then learn the details at your own pace.
+- **See it before you build it.** Simulation is built in, so you can practice with no robot at all.
+- **One library, many robots.** Hardware changes; your code and habits don't.
+- **Docs you can trust.** APIs stay stable and docs stay current, so tutorials (and AI assistants) stay correct.
+- **Real people to help.** Ask anything on [Discord](https://discord.gg/yass).
 
 <details>
-<summary><b>👩‍🏫 For mentors</b></summary>
+<summary><b>For mentors</b></summary>
 <br>
 
 Teach control step by step and let students see every change in simulation. Because the API stays stable, your lessons keep working year after year.
@@ -140,25 +140,25 @@ Teach control step by step and let students see every change in simulation. Beca
 
 ---
 
-## 📣 Follow along
+## Follow along
 
-| | |
+| Channel | Link |
 | --- | --- |
-| 🌐 **Website** | [yassrobotics.com](https://yassrobotics.com) |
-| ▶️ **YouTube** | [@YASSRobotics](https://www.youtube.com/@YASSRobotics): tutorials from your first project to a working robot |
-| 📸 **Instagram** | [@yassrobotics](https://www.instagram.com/yassrobotics) |
-| 💬 **Discord** | [discord.gg/yass](https://discord.gg/yass): help, even if it has nothing to do with our libraries |
+| **Website** | [yassrobotics.com](https://yassrobotics.com) |
+| **YouTube** | [@YASSRobotics](https://www.youtube.com/@YASSRobotics): tutorials from your first project to a working robot |
+| **Instagram** | [@yassrobotics](https://www.instagram.com/yassrobotics) |
+| **Discord** | [discord.gg/yass](https://discord.gg/yass): help, even if it has nothing to do with our libraries |
 
 ---
 
-## 💚 Thank you, Team YASS
+## Thank you, Team YASS
 
 <img src="https://raw.githubusercontent.com/Yet-Another-Software-Suite/.github/main/assets/rivet.png" alt="Rivet, the YASS mascot" width="100" align="right">
 
 YASS exists because of the students, mentors and contributors who build it, test it and teach with it. Every library, doc page, video and late-night Discord answer comes from Team YASS. Thank you for making robot code easier for every team.
 
 <details>
-<summary><b>🤝 Contributing</b></summary>
+<summary><b>Contributing</b></summary>
 <br>
 
 Issues and PRs are welcome on any of our repos. Check each project's `CONTRIBUTING` guidelines and open issues to see where to start. For general questions, the [Discord](https://discord.gg/yass) is the best place to ask.
@@ -166,7 +166,7 @@ Issues and PRs are welcome on any of our repos. Check each project's `CONTRIBUTI
 </details>
 
 <details>
-<summary><b>📄 License</b></summary>
+<summary><b>License</b></summary>
 <br>
 
 Our projects are open source under a mix of licenses (LGPL, MIT, GPL). Check each repository for its specific terms.
